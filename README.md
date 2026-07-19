@@ -132,6 +132,14 @@ IPFS metadata is used for richer pool and project details. The contract stores m
 | Explorer | https://testnet.monadscan.com/address/0xE651b144c78E58454E62578a495dE47bDBbFAD64#code |
 | Status | Hackathon testnet build |
 
+## License
+
+EXIT is source-available for hackathon review, learning, personal experimentation, and non-commercial development.
+
+Commercial use is not allowed without prior written permission from the project owner. That includes operating a production service, launching a paid or monetized derivative, rebranding EXIT, or using the contracts, interface, branding, or market design in a commercial product.
+
+See [LICENSE](LICENSE) for the full terms.
+
 ## Product Surface
 
 The web app is a working marketplace, not a landing page.
@@ -301,4 +309,3 @@ EXIT is not a complaint board.
 It is a coordination layer for credible exits.
 
 When users hate a product enough to fund its replacement, builders should be able to see that demand, compete for it, and get paid by the people asking for the alternative.
-

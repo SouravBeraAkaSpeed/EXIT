@@ -1,0 +1,37 @@
+EXIT Non-Commercial Hackathon License
+Version 1.0
+
+Copyright (c) 2026 EXIT contributors.
+
+This repository is source-available for hackathon review, learning, personal experimentation,
+non-commercial research, and non-commercial development only.
+
+Permission is granted to:
+
+1. View, clone, and run the software for evaluation, judging, education, or personal use.
+2. Modify the software for non-commercial experiments.
+3. Share small excerpts or screenshots for commentary, review, or hackathon coverage.
+4. Deploy temporary testnet instances for non-commercial demonstration purposes.
+
+You may not, without prior written permission from the copyright holder:
+
+1. Use the software, smart contracts, interface, branding, or product concept for commercial
+   purposes.
+2. Operate a public or production service based on this software.
+3. Sell, license, sublicense, rent, or monetize access to this software or a derivative work.
+4. Use this software to provide paid consulting, hosted services, SaaS, marketplace services,
+   bounty services, or financial products.
+5. Rebrand the product, launch a competing commercial version, or use the EXIT name, identity,
+   interface, or market design in a commercial product.
+6. Remove or obscure this license notice.
+
+Commercial use requires explicit written permission. To request permission, contact the project
+owner through the GitHub repository.
+
+The software is provided "as is", without warranty of any kind, express or implied, including
+but not limited to warranties of merchantability, fitness for a particular purpose, and
+non-infringement. In no event shall the authors or copyright holders be liable for any claim,
+damages, or other liability arising from the software or its use.
+
+This license does not grant any rights to trademarks, service marks, product names, logos,
+branding, or other identity assets associated with EXIT.

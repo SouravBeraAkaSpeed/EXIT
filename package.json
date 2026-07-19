@@ -2,6 +2,7 @@
   "name": "exit",
   "version": "0.1.0",
   "private": true,
+  "license": "SEE LICENSE IN LICENSE",
   "packageManager": "pnpm@9.6.0",
   "scripts": {
     "dev": "pnpm --filter @exit/web dev",
