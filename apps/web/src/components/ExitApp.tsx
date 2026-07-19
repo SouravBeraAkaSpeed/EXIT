@@ -716,11 +716,11 @@ export function ExitApp() {
             <div className="mb-4 inline-flex rounded-[6px] border border-[#e50914] px-2 py-1 text-xs font-bold uppercase text-[#e50914]">
               Customer-funded exits
             </div>
-            <h1 className="max-w-4xl text-3xl font-black leading-tight tracking-normal sm:text-6xl">
-              Companies decide what gets built. EXIT lets customers decide.
+            <h1 className="max-w-5xl text-3xl font-black leading-tight tracking-normal sm:text-5xl xl:text-6xl">
+              An onchain market where customers collectively fund a competitor to a product they hate.
             </h1>
             <p className="mt-3 max-w-3xl text-base font-semibold text-[#333] sm:mt-4 sm:text-lg">
-              An onchain market where customers collectively fund a competitor to a product they hate.
+              Companies decide what gets built. EXIT lets customers decide.
             </p>
           </div>
           <div className="border border-black p-4">
