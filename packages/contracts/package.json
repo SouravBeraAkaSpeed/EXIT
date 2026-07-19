@@ -1,0 +1,21 @@
+{
+  "name": "@exit/contracts",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:monad": "hardhat run scripts/deploy.ts --network monadTestnet",
+    "demo:monad": "hardhat run scripts/create-demo-pool.ts --network monadTestnet",
+    "export": "tsx scripts/export-abi.ts"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.2"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.26.3",
+    "tsx": "^4.19.2"
+  }
+}

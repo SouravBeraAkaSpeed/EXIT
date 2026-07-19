@@ -2,25 +2,18 @@
   "name": "exit",
   "version": "0.1.0",
   "private": true,
+  "packageManager": "pnpm@9.6.0",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
-  },
-  "dependencies": {
-    "next": "16.2.10",
-    "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "dev": "pnpm --filter @exit/web dev",
+    "build": "pnpm -r build",
+    "lint": "pnpm --filter @exit/web lint",
+    "test": "pnpm --filter @exit/contracts test",
+    "contracts:compile": "pnpm --filter @exit/contracts compile",
+    "contracts:export": "pnpm --filter @exit/contracts export",
+    "deploy:monad": "pnpm --filter @exit/contracts deploy:monad",
+    "demo:monad": "pnpm --filter @exit/contracts demo:monad"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "^4",
-    "@types/node": "^20",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
-    "eslint": "^9",
-    "eslint-config-next": "16.2.10",
-    "tailwindcss": "^4",
     "typescript": "^5"
   }
 }
