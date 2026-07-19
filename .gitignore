@@ -43,6 +43,8 @@ dev-server*.log
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
+!**/.env.example
 
 # vercel
 .vercel

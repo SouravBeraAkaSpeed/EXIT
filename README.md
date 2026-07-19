@@ -177,6 +177,42 @@ PINATA_JWT=...
 
 Never commit `.env`. It contains private keys and API secrets.
 
+## Vercel Deployment
+
+EXIT is prepared for the standard Vercel GitHub flow.
+
+When importing the GitHub repository into Vercel:
+
+```text
+Repository: SouravBeraAkaSpeed/EXIT
+Framework Preset: Next.js
+Root Directory: apps/web
+Install Command: pnpm install
+Build Command: pnpm run build
+Output Directory: .next
+```
+
+Add only these environment variables to the Vercel web project:
+
+```bash
+NEXT_PUBLIC_WALLETCONNECT_PROJECT_ID=...
+NEXT_PUBLIC_EXIT_MARKET_ADDRESS=0xE651b144c78E58454E62578a495dE47bDBbFAD64
+NEXT_PUBLIC_MONAD_TESTNET_RPC_URL=https://testnet-rpc.monad.xyz
+PINATA_JWT=...
+```
+
+`PINATA_JWT` is server-only and should be marked as a secret/sensitive value in Vercel.
+
+Do not add these contract deployment variables to Vercel:
+
+```bash
+PRIVATE_KEY
+EXIT_TREASURY
+MONADSCAN_API_KEY
+```
+
+Those are only for local contract deployment and verification, not for the public web app.
+
 ## Commands
 
 Compile contracts:
@@ -288,4 +324,3 @@ EXIT is not a complaint board.
 It is a coordination mechanism for credible exits.
 
 When users hate a product enough to fund its replacement, builders should be able to see that demand, compete for it, and get paid by the people who asked for the alternative.
-
